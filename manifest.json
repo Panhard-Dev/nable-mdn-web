@@ -1,0 +1,23 @@
+{
+  "name": "nable-mdn-web",
+  "description": "Subset of MDN Web Docs Markdown for Nable RAG indexing.",
+  "source": {
+    "repository": "https://github.com/mdn/content",
+    "commit": "8ede916a8af8537114db737b914cef1d721fda84",
+    "licenseFile": "MDN-LICENSE.md"
+  },
+  "paths": [
+    "files/en-us/web/html",
+    "files/en-us/web/css",
+    "files/en-us/web/javascript",
+    "files/en-us/web/api",
+    "files/en-us/web/http",
+    "files/en-us/web/svg",
+    "files/en-us/web/accessibility",
+    "files/en-us/web/performance",
+    "files/en-us/web/security",
+    "files/en-us/learn_web_development"
+  ],
+  "markdownFiles": 12104,
+  "recommendedFunil": "nable-funil-mdn-web"
+}
